@@ -7,12 +7,12 @@ compiled: the ROM build just copies these files in.
 The kernel is Android Common Kernel `android17-6.18` (`6.18.66-Suvkernel`)
 with Qualcomm's lahaina platform carried over from 6.12, built from the
 `main` branch of
-[redwood-6.18-kernel](https://github.com/suvojeet-sengupta/redwood-6.18-kernel).
+[redwood-6.18-kernel](https://github.com/Suvkernel/redwood-6.18-kernel).
 The vendor modules come from
-[redwood-6.18-modules](https://github.com/suvojeet-sengupta/redwood-6.18-modules).
+[redwood-6.18-modules](https://github.com/Suvkernel/redwood-6.18-modules).
 `build-info.txt` says exactly which build this is. What works and what
 doesn't is tracked in
-[redwood-6.18-devicetrees](https://github.com/suvojeet-sengupta/redwood-6.18-devicetrees).
+[redwood-6.18-devicetrees](https://github.com/Suvkernel/redwood-6.18-devicetrees).
 
 ## What's inside
 
